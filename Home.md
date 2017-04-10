@@ -32,6 +32,7 @@ Grand total with receiver typically under $50.00 USD as of April 2017.
 * MG Chemicals No Clean Flux Paste, 10 ml Syringe
 * MG Chemicals Leaded Solder Paste, Sn63/Pb37, No Clean, 1.2 oz Syringe
 * 63/37 0.3mm rosin core solder
+* Kapton tape (optional) can be used to hold down F4 chip when hand soldering
 * Hakko 599B-02 Solder Tip Cleaning Wire and Holder
 * 2-in-1 SMD Hot Air Rework and Soldering Iron Station
 * Solder wick
