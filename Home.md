@@ -45,6 +45,7 @@ Grand total with receiver typically under $50.00 USD as of April 2017.
 * Old toothbrush for removing stubborn flux from board
 * Digital Multimeter with continuity function very handy (e.g. Fluke brand)
 * Fluke TP88 Rigid Back Probe Pin Set, 2" Length piercing probes (sharp fine point)
+* 10x or great magnification for close visual examination of solder pads etc
 * JST-PH 2.0 Pin Male Female Connector Cable Kit for Blade Inductrix Battery Upgrade
 * Double-sided tape for mounting receiver and FPV camera
 * Electrical tape to put on PCB before using double-sided tape for cleaner removal
