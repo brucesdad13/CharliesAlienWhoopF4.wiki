@@ -6,7 +6,7 @@ Here's a short shopping list. The Excel spreadsheet in the resources folder is t
 
 1. 1 x AlienWhoop printed circuit board (PCB)
 2. 1 x STM32F405RGT (the brains of the operation; MCU on PCB)
-3. 1 x MPU9250 (9-axis motion sensor; U1 on PCB)
+3. 1 x MPU9250 (9-axis motion sensor; U1 on PCB) *NOTE: if compass not needed/wanted order the MPU-6500 and save $$$
 4. 1 x TPS63001DRCR (buck boost 3.3v; U2 on PCB)
 5. 1 x NR3015T2R2M (fixed inductor; L1 on PCB)
 6. 2 x JMK212AB7106KG-T (10uF capacitors; C11 & C13 on PCB)
